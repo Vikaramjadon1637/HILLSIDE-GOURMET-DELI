@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Hillside Gourmet Deli | New York's Finest — Since Day One</title>
+<meta name="description" content="Hillside Gourmet Deli — Premium deli meats, artisan cheeses, gourmet sandwiches. 4534 Broadway, Washington Heights, New York NY 10040. Call (212) 942-3232."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+<link rel="stylesheet" href="style.css"/>
+
+</head>
+<body>
+
+<!-- LOADER -->
+<div id="ld">
+  <div class="ld-word">
+    <span>H</span><span>I</span><span>L</span><span>L</span><span>S</span><span>I</span><span>D</span><span>E</span>
+  </div>
+  <div class="ld-line"></div>
+</div>
+
+<!-- ANNOUNCEMENT BAR -->
+<div class="ann" id="ann">
+  <div class="ann-in">
+    <p class="ann-txt">🎰 We sold a <em>$2 MILLION</em> winning lottery ticket — Try your luck at 4534 Broadway, NYC!</p>
+    <button class="ann-x" onclick="document.getElementById('ann').remove();document.querySelector('.nav').style.top='0'">✕</button>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="nav" id="nav">
+  <div class="nav-in">
+    <a href="#home" class="nav-logo">
+      <div class="logo-sq">HGD</div>
+      <span class="logo-name">Hillside Deli</span>
+    </a>
+    <ul class="nav-links" id="navL">
+      <li><a href="#home" class="nl on">Home</a></li>
+      <li><a href="#menu" class="nl">Menu</a></li>
+      <li><a href="#specialties" class="nl">Specialties</a></li>
+      <li><a href="#gallery" class="nl">Gallery</a></li>
+      <li><a href="#about" class="nl">About</a></li>
+      <li><a href="#contact" class="nl">Contact</a></li>
+    </ul>
+    <div class="nav-r">
+      <a href="tel:+12129423232" class="nav-cta"><i class="fas fa-phone"></i><span>212-942-3232</span></a>
+      <button class="ham" id="ham"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+<div class="mob-bg" id="mobBg"></div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-media">
+    <div class="hs on">
+      <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1800&q=90&auto=format&fit=crop" alt="Gourmet deli spread"/>
+    </div>
+    <div class="hs">
+      <img src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?w=1800&q=90&auto=format&fit=crop" alt="Fresh deli meats"/>
+    </div>
+    <div class="hs">
+      <img src="https://images.unsplash.com/photo-1482049016688-2d3e1b311543?w=1800&q=90&auto=format&fit=crop" alt="Artisan food"/>
+    </div>
+  </div>
+  <div class="hero-dim"></div>
+  <div class="hero-dim2"></div>
+  <div class="hero-body">
+    <div class="hero-eyebrow"><span class="ey-line"></span><span class="ey-txt">Washington Heights · New York City</span></div>
+    <h1 class="hero-h1">
+      <span class="h1a">CRAFTED</span>
+      <span class="h1b">WITH LOVE</span>
+      <span class="h1c">SERVED FRESH</span>
+    </h1>
+    <p class="hero-p">New York's neighborhood deli — gourmet flavors, handcrafted specialties, and a warm welcome every single day at 4534 Broadway.</p>
+    <div class="hero-btns">
+      <a href="#menu" class="btn-yellow"><i class="fas fa-utensils"></i> Explore Menu</a>
+      <a href="#about" class="btn-border">Our Story <i class="fas fa-arrow-right"></i></a>
+    </div>
+    <div class="hero-stats">
+      <div class="hs-item"><span class="hs-n">15+</span><span class="hs-l">Years in NYC</span></div>
+      <div class="hs-item"><span class="hs-n">200+</span><span class="hs-l">Menu Items</span></div>
+      <div class="hs-item"><span class="hs-n">$2M</span><span class="hs-l">Winning Ticket</span></div>
+    </div>
+  </div>
+  <div class="hero-dots">
+    <button class="hd on" onclick="gS(0)"></button>
+    <button class="hd" onclick="gS(1)"></button>
+    <button class="hd" onclick="gS(2)"></button>
+  </div>
+  <div class="scroll-ind"><span class="si-txt">Scroll</span><div class="si-line"></div></div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker" aria-hidden="true">
+  <div class="tick-track">
+    <span>Fresh Deli Meats</span><span class="sep"> ✦ </span><span>Artisan Cheeses</span><span class="sep"> ✦ </span><span>Gourmet Sandwiches</span><span class="sep"> ✦ </span><span>Lottery Tickets</span><span class="sep"> ✦ </span><span>Specialty Grocery</span><span class="sep"> ✦ </span><span>Daily Specials</span><span class="sep"> ✦ </span><span>Fresh Produce</span><span class="sep"> ✦ </span><span>Premium Coffee</span><span class="sep"> ✦ </span><span>Fresh Deli Meats</span><span class="sep"> ✦ </span><span>Artisan Cheeses</span><span class="sep"> ✦ </span><span>Gourmet Sandwiches</span><span class="sep"> ✦ </span><span>Lottery Tickets</span><span class="sep"> ✦ </span><span>Specialty Grocery</span><span class="sep"> ✦ </span><span>Daily Specials</span><span class="sep"> ✦ </span><span>Fresh Produce</span><span class="sep"> ✦ </span><span>Premium Coffee</span><span class="sep"> ✦ </span>
+  </div>
+</div>
+
+<!-- FEATURES -->
+<section class="feats">
+  <div class="c">
+    <div class="feats-grid">
+      <div class="feat" data-d="0"><div class="feat-num">01</div><div class="feat-ico"><i class="fas fa-leaf"></i></div><h3>Always Fresh</h3><p>Daily deliveries ensure every product meets the highest freshness standards, every single morning without exception.</p></div>
+      <div class="feat" data-d="120"><div class="feat-num">02</div><div class="feat-ico"><i class="fas fa-heart"></i></div><h3>Community First</h3><p>Proudly serving Washington Heights for over a decade. Your neighborhood deli — your daily ritual in New York City.</p></div>
+      <div class="feat" data-d="240"><div class="feat-num">03</div><div class="feat-ico"><i class="fas fa-medal"></i></div><h3>Gourmet Quality</h3><p>Curated premium meats, artisan cheeses, and specialty items from the world's finest producers and local farms.</p></div>
+      <div class="feat" data-d="360"><div class="feat-num">04</div><div class="feat-ico"><i class="fas fa-ticket-alt"></i></div><h3>Lucky Lottery</h3><p>We sold a $2 Million winning ticket right here. Stop in and try your luck — good fortune may be waiting.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="menu-s" id="menu">
+  <div class="c">
+    <div class="sh">
+      <div class="sh-tag">What We Offer</div>
+      <h2 class="sh-h2">OUR <em>Signature</em> MENU</h2>
+      <p class="sh-p">From classic New York deli staples to gourmet creations — every bite tells a story of craftsmanship.</p>
+    </div>
+    <div class="mtabs">
+      <button class="tb on" data-tab="s">Sandwiches</button>
+      <button class="tb" data-tab="d">Deli & Meats</button>
+      <button class="tb" data-tab="c">Cheese & Dairy</button>
+      <button class="tb" data-tab="g">Specialty Grocery</button>
+      <button class="tb" data-tab="b">Beverages</button>
+    </div>
+
+    <div class="mpanel on" id="tp-s">
+      <div class="mgrid">
+        <div class="mc"><div class="mc-img"><img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=700&q=85&auto=format&fit=crop" alt="The Hillside Classic sandwich"/><span class="mc-badge hot">Best Seller</span></div><div class="mc-body"><div class="mc-row"><span class="mc-name">The Hillside Classic</span><span class="mc-price">$12.99</span></div><p>Smoked turkey, Swiss, crisp lettuce, heirloom tomato, house aioli on fresh-baked sourdough.</p></div></div>
+        <div class="mc"><div class="mc-img"><img src="https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?w=700&q=85&auto=format&fit=crop" alt="NYC Pastrami sandwich"/><span class="mc-badge nyc">NYC Classic</span></div><div class="mc-body"><div class="mc-row"><span class="mc-name">New Yorker Pastrami</span><span class="mc-price">$14.99</span></div><p>House-cured pastrami, spicy mustard, half-sour pickles on seeded rye. The authentic NYC experience.</p></div></div>
+        <div class="mc"><div class="mc-img"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=700&q=85&auto=format&fit=crop" alt="Veggie sandwich"/><span class="mc-badge veg">Vegetarian</span></div><div class="mc-body"><div class="mc-row"><span class="mc-name">Veggie Delight</span><span class="mc-price">$10.99</span></div><p>Roasted peppers, creamy avocado, fresh mozzarella, peppery arugula, balsamic reduction.</p></div></div>
+        <div class="mc"><div class="mc-img"><img src="https://images.unsplash.com/photo-1565299507177-b0ac66763828?w=700&q=85&auto=format&fit=crop" alt="Italian Supreme"/><span class="mc-badge ch">Chef's Pick</span></div><div class="mc-body"><div class="mc-row"><span class="mc-name">Italian Supreme</span><span class="mc-price">$13.99</span></div><p>Capicola, Genoa salami, aged provolone, roasted peppers, olive tapenade on artisan ciabatta.</p></div></div>
+        <div class="mc"><div class="mc-img"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700&q=85&auto=format&fit=crop" alt="BLT sandwich"/></div><div class="mc-body"><div class="mc-row"><span class="mc-name">BLT Supreme</span><span class="mc-price">$11.99</span></div><p>Thick-cut applewood bacon, heirloom tomatoes, butter lettuce, herb aioli on brioche toast.</p></div></div>
+        <div class="mc"><div class="mc-img"><img src="https://images.unsplash.com/photo-1603360946369-dc9bb6258143?w=700&q=85&auto=format&fit=crop" alt="Tuna Melt"/></div><div class="mc-body"><div class="mc-row"><span class="mc-name">Tuna Melt</span><span class="mc-price">$11.49</span></div><p>Albacore tuna, aged cheddar, capers, red onion — grilled golden on marble rye bread.</p></div></div>
+      </div>
+    </div>
+    <div class="mpanel" id="tp-d">
+      <div class="mgrid">
+        <div class="mc"><div class="mc-img"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=700&q=85&auto=format&fit=crop" alt="Pastrami cuts"/><span class="mc-badge hot">House Made</span></div><div class="mc-body"><div class="mc-row"><span class="mc-name">House Pastrami</span><span class="mc-price">$18.99/lb</span></div><p>Slow-cured in-house with our secret 12-spice blend. Sliced to your exact preference.</p></div></div>
+        <div class="mc"><div class="mc-img"><img src="https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?w=700&q=85&auto=format&fit=crop" alt="Smoked turkey"/></div><div class="mc-body"><div class="mc-row"><span class="mc-name">Smoked Turkey</span><span class="mc-price">$14.99/lb</span></div><p>Premium whole-muscle turkey breast, naturally wood-smoked. Gluten-free and delicious.</p></div></div>
+        <div class="mc"><div class="mc-img"><img src="https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?w=700&q=85&auto=format&fit=crop" alt="Black Forest Ham"/></div><div class="mc-body"><div class="mc-row"><span class="mc-name">Black Forest Ham</span><span class="mc-price">$12.99/lb</span></div><p>Authentic German-style Black Forest ham — smoky, tender, layered with flavour.</p></div></div>
+      </div>
+    </div>
+    <div class="mpanel" id="tp-c">
+      <div class="mgrid">
+        <div class="mc"><div class="mc-img"><img src="https://images.unsplash.com/photo-1452195100486-9cc805987862?w=700&q=85&auto=format&fit=crop" alt="Artisan cheese board"/><span class="mc-badge hot">Fan Favorite</span></div><div class="mc-body"><div class="mc-row"><span class="mc-name">Artisan Cheese Board</span><span class="mc-price">from $24.99</span></div><p>Curated selection of imported and domestic artisan cheeses. Perfect for entertaining.</p></div></div>
+        <div class="mc"><div class="mc-img"><img src="https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?w=700&q=85&auto=format&fit=crop" alt="Fresh mozzarella"/></div><div class="mc-body"><div class="mc-row"><span class="mc-name">Fresh Mozzarella</span><span class="mc-price">$8.99/ball</span></div><p>Hand-pulled fresh daily. Creamy, milky — pairs beautifully with heirloom tomatoes.</p></div></div>
+        <div class="mc"><div class="mc-img"><img src="https://images.unsplash.com/photo-1559561853-08451507cbe7?w=700&q=85&auto=format&fit=crop" alt="Aged Parmesan"/></div><div class="mc-body"><div class="mc-row"><span class="mc-name">Aged Parmesan</span><span class="mc-price">$22.99/lb</span></div><p>24-month Parmigiano-Reggiano from Emilia-Romagna, Italy. Exceptional quality.</p></div></div>
+      </div>
+    </div>
+    <div class="mpanel" id="tp-g">
+      <div class="mgrid">
+        <div class="mc"><div class="mc-img"><img src="https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=700&q=85&auto=format&fit=crop" alt="Olive oils"/></div><div class="mc-body"><div class="mc-row"><span class="mc-name">Imported Olive Oils</span><span class="mc-price">from $12.99</span></div><p>Cold-pressed extra virgin olive oils from Spain, Italy, and Greece. Uncompromising quality.</p></div></div>
+        <div class="mc"><div class="mc-img"><img src="https://images.unsplash.com/photo-1465014925804-7b9ede58d0d7?w=700&q=85&auto=format&fit=crop" alt="Artisan preserves"/><span class="mc-badge veg">Local</span></div><div class="mc-body"><div class="mc-row"><span class="mc-name">Artisan Preserves</span><span class="mc-price">from $5.99</span></div><p>Small-batch pickles, jams, chutneys from local NYC-area producers. Restocked weekly.</p></div></div>
+        <div class="mc"><div class="mc-img"><img src="https://images.unsplash.com/photo-1514325253031-4b67e1daaab5?w=700&q=85&auto=format&fit=crop" alt="Stationery stamps"/></div><div class="mc-body"><div class="mc-row"><span class="mc-name">Stamps & Stationery</span><span class="mc-price">Market Price</span></div><p>USPS stamps, greeting cards, envelopes — essential stationery always in stock.</p></div></div>
+      </div>
+    </div>
+    <div class="mpanel" id="tp-b">
+      <div class="mgrid">
+        <div class="mc"><div class="mc-img"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=700&q=85&auto=format&fit=crop" alt="Specialty coffee"/><span class="mc-badge hot">Morning Fave</span></div><div class="mc-body"><div class="mc-row"><span class="mc-name">Specialty Coffee</span><span class="mc-price">from $3.49</span></div><p>Single-origin beans, espresso drinks, lattes and cold brew — made fresh daily.</p></div></div>
+        <div class="mc"><div class="mc-img"><img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=700&q=85&auto=format&fit=crop" alt="Fresh juice"/></div><div class="mc-body"><div class="mc-row"><span class="mc-name">Fresh Pressed Juice</span><span class="mc-price">from $5.99</span></div><p>Cold-pressed and freshly squeezed juices using seasonal fruits every morning.</p></div></div>
+        <div class="mc"><div class="mc-img"><img src="https://images.unsplash.com/photo-1543253687-c931c8e01820?w=700&q=85&auto=format&fit=crop" alt="Craft soda"/></div><div class="mc-body"><div class="mc-row"><span class="mc-name">Craft Sodas</span><span class="mc-price">from $2.99</span></div><p>Curated craft sodas, sparkling mineral waters and natural beverages for every taste.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SPECIALTIES SPLIT -->
+<section class="split-s" id="specialties">
+  <div class="split-g">
+    <div class="sv">
+      <div class="sv-img"><img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=1200&q=90&auto=format&fit=crop" alt="Premium deli counter with meats and cheeses"/></div>
+      <div class="sv-over"></div>
+      <div class="sv-tag"><i class="fas fa-award"></i> NYC's Finest Deli</div>
+      <div class="sv-sub">
+        <div class="sv-sub-img"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600&q=85&auto=format&fit=crop" alt="Fresh baked bread loaves"/></div>
+      </div>
+    </div>
+    <div class="sc">
+      <div class="sh-tag" style="justify-content:flex-start;color:#0a0a0a;font-size:.68rem;font-weight:800;letter-spacing:5px;text-transform:uppercase;margin-bottom:16px">Our Specialties</div>
+      <h2 class="sc-h2">THE ART OF <em>New York</em> DELI</h2>
+      <p>For generations, the New York deli has been more than a place to eat — it's a cultural institution. At Hillside Gourmet Deli, we honor that tradition while bringing modern gourmet sensibility to every item we carry every day.</p>
+      <div class="sp-list">
+        <div class="sp-item"><div class="sp-ico"><i class="fas fa-fire-alt"></i></div><div><h4>Slow-Cured Meats</h4><p>Our pastrami and corned beef follow time-honored recipes, cured for days to develop unmatched depth of flavor.</p></div></div>
+        <div class="sp-item"><div class="sp-ico"><i class="fas fa-bread-slice"></i></div><div><h4>House-Baked Breads</h4><p>Every sandwich starts with bread baked fresh on premises — sourdough, rye, ciabatta, and brioche daily.</p></div></div>
+        <div class="sp-item"><div class="sp-ico"><i class="fas fa-seedling"></i></div><div><h4>Farm to Counter</h4><p>Seasonal produce from regional farms ensures peak flavor and maximum nutrition in every bite we serve.</p></div></div>
+      </div>
+      <a href="#contact" class="btn-dark"><i class="fas fa-map-marker-alt"></i> Visit Us Today</a>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gal-s" id="gallery">
+  <div class="c">
+    <div class="sh">
+      <div class="sh-tag">Visual Story</div>
+      <h2 class="sh-h2">A FEAST FOR <em>the Eyes</em></h2>
+    </div>
+    <div class="gal-grid">
+      <div class="gi a"><img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=900&q=85&auto=format&fit=crop" alt="Restaurant interior deli"/><div class="gi-ov"><span>Our Store</span></div></div>
+      <div class="gi b"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=900&q=85&auto=format&fit=crop" alt="Gourmet food spread"/><div class="gi-ov"><span>Gourmet Spread</span></div></div>
+      <div class="gi c"><img src="https://images.unsplash.com/photo-1567620832903-9fc6debc209f?w=700&q=85&auto=format&fit=crop" alt="Fresh pastries baked"/><div class="gi-ov"><span>Fresh Baked</span></div></div>
+      <div class="gi d"><img src="https://images.unsplash.com/photo-1550583724-b2692b85b150?w=900&q=85&auto=format&fit=crop" alt="Artisan cheese board"/><div class="gi-ov"><span>Cheese Board</span></div></div>
+      <div class="gi e"><img src="https://images.unsplash.com/photo-1603360946369-dc9bb6258143?w=700&q=85&auto=format&fit=crop" alt="Signature sandwich"/><div class="gi-ov"><span>Sandwich</span></div></div>
+      <div class="gi f"><img src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?w=600&q=85&auto=format&fit=crop" alt="Deli meats counter"/><div class="gi-ov"><span>Deli Counter</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- LOTTERY SECTION -->
+<section class="lot-s">
+  <div class="lot-bg-txt">LUCKY</div>
+  <div class="c">
+    <div class="lot-in">
+      <div class="lot-vis">🎰</div>
+      <div class="lot-cnt">
+        <div style="font-size:.68rem;font-weight:800;letter-spacing:5px;text-transform:uppercase;color:rgba(10,10,10,.5);margin-bottom:16px">Lucky Lottery</div>
+        <h2>WE SOLD A <em>$2 Million</em> WINNING TICKET</h2>
+        <p>Your lucky numbers could be next. Stop by and pick up your lottery tickets — good fortune might be waiting right here at Hillside Gourmet Deli on Broadway, Washington Heights, New York.</p>
+        <a href="tel:+12129423232" class="btn-black"><i class="fas fa-phone"></i> Call: (212) 942-3232</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about-s" id="about">
+  <div class="c">
+    <div class="about-g">
+      <div class="about-cnt">
+        <div class="ab-tag">Our Story</div>
+        <h2 class="ab-h2">MORE THAN <em>a Deli</em></h2>
+        <p class="ab-lead">Nestled at 4534 Broadway in Washington Heights, Hillside Gourmet Deli is a cornerstone of our community. We believe food is more than sustenance — it's connection, memory, and love served fresh daily.</p>
+        <p class="ab-body">Our team is dedicated to sourcing the finest products, maintaining the highest freshness standards, and serving every customer with genuine warmth. When you walk through our doors, you're not just a customer — you're family.</p>
+        <div class="ab-vals">
+          <div class="av">100% Fresh Daily</div>
+          <div class="av">Community Focused</div>
+          <div class="av">Quality Guaranteed</div>
+          <div class="av">Always Friendly</div>
+        </div>
+        <div class="ab-sig">— The Hillside Family</div>
+      </div>
+      <div class="about-vis">
+        <div class="av-img"><img src="https://images.unsplash.com/photo-1542010589005-d1eacc3918f2?w=900&q=90&auto=format&fit=crop" alt="Deli storefront Washington Heights"/></div>
+        <div class="av-chip"><strong>Washington Heights, NYC</strong><span>4534 Broadway #193 · NY 10040</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="rev-s">
+  <div class="c">
+    <div class="sh">
+      <div class="sh-tag">Customer Love</div>
+      <h2 class="sh-h2">WHAT OUR <em>Neighbors</em> SAY</h2>
+      <div class="rat-row">
+        <div class="rat-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i></div>
+        <span class="rat-n">3.1</span>
+        <span class="rat-lbl">8 Google Reviews</span>
+      </div>
+    </div>
+    <div class="rev-wrap">
+      <div class="rev-track" id="revT">
+        <div class="rc"><div class="rc-top"><div class="rc-av" style="background:#e8ff00">PN</div><div class="rc-info"><strong>Pete Nicholls</strong><div class="rstars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div></div><i class="fab fa-google rc-g"></i></div><p>"I only ever buy lottery tickets from this place — whomever is on the register is always friendly and nice. They recently sold a $2 million winning ticket!"</p><span class="rc-date">3 years ago</span></div>
+        <div class="rc"><div class="rc-top"><div class="rc-av" style="background:#e8ff00">MJ</div><div class="rc-info"><strong>Marcus Johnson</strong><div class="rstars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></div></div><i class="fab fa-google rc-g"></i></div><p>"Best pastrami sandwich outside a proper Jewish deli. Bread always fresh, staff incredibly welcoming. True Washington Heights gem!"</p><span class="rc-date">1 year ago</span></div>
+        <div class="rc"><div class="rc-top"><div class="rc-av" style="background:#e8ff00">SR</div><div class="rc-info"><strong>Sofia Rodriguez</strong><div class="rstars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div></div><i class="fab fa-google rc-g"></i></div><p>"Hidden gem in the neighborhood. Great selection, incredible cheese variety, staff goes above and beyond every time. Love this place!"</p><span class="rc-date">8 months ago</span></div>
+        <div class="rc"><div class="rc-top"><div class="rc-av" style="background:#e8ff00">DT</div><div class="rc-info"><strong>David Torres</strong><div class="rstars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><i class="far fa-star"></i></div></div><i class="fab fa-google rc-g"></i></div><p>"Good spot for a quick lunch. The Italian sub is solid and prices are fair for NYC standards. Definitely coming back."</p><span class="rc-date">6 months ago</span></div>
+        <div class="rc"><div class="rc-top"><div class="rc-av" style="background:#e8ff00">AK</div><div class="rc-info"><strong>Amy Kim</strong><div class="rstars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div></div><i class="fab fa-google rc-g"></i></div><p>"Always fresh products! Deli counter staff is knowledgeable and helpful. My absolute go-to spot in the entire neighborhood."</p><span class="rc-date">4 months ago</span></div>
+      </div>
+      <div class="rev-ctrl">
+        <button class="rnav" id="rP" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+        <div class="rdw" id="rDW"></div>
+        <button class="rnav" id="rN" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+      </div>
+    </div>
+    <div class="rev-cta">
+      <a href="https://search.google.com/local/writereview" target="_blank" rel="noopener" class="btn-outline"><i class="fab fa-google"></i> Leave a Review on Google</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-s" id="contact">
+  <div class="c">
+    <div class="sh">
+      <div class="sh-tag">Find Us</div>
+      <h2 class="sh-h2">VISIT <em>Hillside</em></h2>
+    </div>
+    <div class="cg">
+      <div>
+        <div class="c-info">
+          <div class="ci"><div class="ci-ico"><i class="fas fa-map-marker-alt"></i></div><div><h4>Address</h4><p>4534 Broadway #193<br>New York, NY 10040</p><a href="https://maps.google.com/?q=4534+Broadway+New+York+NY+10040" target="_blank" class="ci-link">Get Directions →</a></div></div>
+          <div class="ci"><div class="ci-ico"><i class="fas fa-phone"></i></div><div><h4>Phone</h4><a href="tel:+12129423232" class="ci-ph">+1 (212) 942-3232</a></div></div>
+          <div class="ci"><div class="ci-ico"><i class="fas fa-clock"></i></div><div><h4>Hours</h4><div class="hrs"><div class="hr-row"><span>Monday – Friday</span><span>7:00 AM – 9:00 PM</span></div><div class="hr-row"><span>Saturday</span><span>8:00 AM – 8:00 PM</span></div><div class="hr-row"><span>Sunday</span><span>8:00 AM – 8:00 PM</span></div></div></div></div>
+        </div>
+        <div class="c-form">
+          <h3>SEND A MESSAGE</h3>
+          <form id="cF" novalidate>
+            <div class="frow2">
+              <div class="fg"><label>First Name</label><input type="text" id="fn" placeholder="John" required/></div>
+              <div class="fg"><label>Last Name</label><input type="text" id="ln" placeholder="Doe" required/></div>
+            </div>
+            <div class="fg"><label>Email Address</label><input type="email" id="em" placeholder="john@example.com" required/></div>
+            <div class="fg"><label>Phone (Optional)</label><input type="tel" id="ph" placeholder="+1 (212) 000-0000"/></div>
+            <div class="fg"><label>Subject</label><select id="sb" required><option value="">Select a topic...</option><option>Place a Large Order</option><option>Catering Inquiry</option><option>Feedback</option><option>General Question</option></select></div>
+            <div class="fg"><label>Message</label><textarea id="ms" rows="4" placeholder="How can we help you today?" required></textarea></div>
+            <button type="submit" class="btn-yellow btn-yfull" id="cBtn"><span>Send Message</span> <i class="fas fa-paper-plane"></i></button>
+            <div class="fsucc" id="fOk"><i class="fas fa-check-circle"></i> Sent! We'll be in touch very soon.</div>
+            <div class="ferr" id="fErr"><i class="fas fa-exclamation-circle"></i> Please fill all required fields.</div>
+          </form>
+        </div>
+      </div>
+      <div class="c-map">
+        <iframe title="Hillside Gourmet Deli Map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3015.6282793986433!2d-73.9346483!3d40.8554481!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c2f53a7e62a855%3A0x1fcdf27f668ac9e!2s4534%20Broadway%2C%20New%20York%2C%20NY%2010040!5e0!3m2!1sen!2sus!4v1700000000000" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <div class="map-chip">
+          <div class="mchip-sq">HGD</div>
+          <div><strong>Hillside Gourmet Deli</strong><span>4534 Broadway #193 · New York, NY 10040</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="nl-s">
+  <div class="c">
+    <div class="nl-in">
+      <div class="nl-txt">
+        <h2>STAY IN THE <em>Know</em></h2>
+        <p>Weekly specials, new arrivals and exclusive deals — delivered to your inbox.</p>
+      </div>
+      <form class="nl-form" id="nlF" novalidate>
+        <input type="email" placeholder="Enter your email address" required/>
+        <button type="submit">Subscribe →</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="ft">
+    <div class="c">
+      <div class="fg2">
+        <div class="fb">
+          <div class="fb-logo">
+            <div class="logo-sq">HGD</div>
+            <span class="logo-name">Hillside Deli</span>
+          </div>
+          <p>New York's neighborhood deli, bringing gourmet quality, community warmth, and genuine hospitality to every visit since day one.</p>
+          <div class="fsoc">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter/X"><i class="fab fa-x-twitter"></i></a>
+            <a href="#" aria-label="Yelp"><i class="fab fa-yelp"></i></a>
+          </div>
+        </div>
+        <div class="fc"><h4>Navigate</h4><ul><li><a href="#home">Home</a></li><li><a href="#menu">Our Menu</a></li><li><a href="#specialties">Specialties</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#about">About Us</a></li><li><a href="#contact">Contact</a></li></ul></div>
+        <div class="fc"><h4>Products</h4><ul><li><a href="#menu">Deli Meats</a></li><li><a href="#menu">Artisan Cheeses</a></li><li><a href="#menu">Fresh Sandwiches</a></li><li><a href="#menu">Specialty Grocery</a></li><li><a href="#menu">Beverages</a></li><li><a href="#menu">Lottery Tickets</a></li></ul></div>
+        <div class="fc"><h4>Contact</h4><div class="fci"><p><i class="fas fa-map-marker-alt"></i>4534 Broadway #193, New York, NY 10040</p><p><i class="fas fa-phone"></i><a href="tel:+12129423232">+1 (212) 942-3232</a></p><p><i class="fas fa-envelope"></i><a href="mailto:hello@hillsidegourmetdeli.com">hello@hillsidegourmetdeli.com</a></p><p><i class="fab fa-whatsapp"></i><a href="https://wa.me/12129423232" target="_blank">WhatsApp Us</a></p></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="fb-bot">
+    <div class="c">
+      <p>© 2025 Hillside Gourmet Deli. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms</a></p>
+      <p>Proudly serving Washington Heights, New York City 🗽</p>
+    </div>
+  </div>
+</footer>
+
+<!-- WHATSAPP -->
+<a href="https://wa.me/12129423232?text=Hello%20Hillside%20Gourmet%20Deli!%20I%27d%20like%20to%20know%20more." class="wa" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <div class="wa-ring"></div>
+  <i class="fab fa-whatsapp"></i>
+  <span class="wa-tip">WhatsApp Us</span>
+</a>
+
+<!-- BACK TO TOP -->
+<button class="btt" id="btt" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+
+<script src="script.js"></script>
+</body>
+</html>
